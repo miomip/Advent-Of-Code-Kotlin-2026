@@ -4,6 +4,7 @@ import java.io.File
 import java.io.FileInputStream
 import java.nio.charset.Charset
 
+
 fun main() {
     val data = FileInputStream(File("C:\\Users\\mint\\Desktop\\AdventOfCode\\resources\\data.txt")).bufferedReader(Charset.defaultCharset())
     val count = mutableMapOf<Int, Int>()
